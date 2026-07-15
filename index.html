@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Petite Caisse</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛒 Petite Caisse</h1>
+    </header>
+
+    <div class="layout">
+      <div class="products">
+        <h2>Produits</h2>
+        <input type="text" id="search" placeholder="Rechercher...">
+        <div id="products-list"></div>
+      </div>
+
+      <div class="cart-section">
+        <h2>Panier</h2>
+
+        <div class="form-row">
+          <label>Caissier</label>
+          <select id="cashier"></select>
+        </div>
+
+        <div class="form-row">
+          <label>Paiement</label>
+          <select id="payment">
+            <option value="Especes">Especes</option>
+            <option value="Mobile">Mobile Money</option>
+            <option value="Virement">Virement</option>
+          </select>
+        </div>
+
+        <div id="cart"></div>
+
+        <div class="totals">
+          <div><span>Sous-total</span><span id="subtotal">0 Ar</span></div>
+          <div><span>TVA 20%</span><span id="tax">0 Ar</span></div>
+          <div class="total-row"><span>TOTAL</span><span id="total">0 Ar</span></div>
+        </div>
+
+        <button id="btn-checkout" disabled>Valider la vente</button>
+      </div>
+    </div>
+  </div>
+  <script src="srcipt.js"></script>
+</body>
+</html>
